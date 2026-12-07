@@ -20,7 +20,7 @@ import carrieresSeine from './cours/carrieres-seine.json';
 import coubron from './cours/coubron.json';
 import saintNomLaBreteche from './cours/saint-nom-la-breteche.json';
 import villeAvray from './cours/ville-avray.json';
-import montesson from './cours/montesson.json';
+import sartrouville from './cours/sartrouville.json';
 import leVesinet from './cours/le-vesinet.json';
 import croissySeine from './cours/croissy-seine.json';
 import sarreUnion from './cours/sarre-union.json';
@@ -55,7 +55,7 @@ const coursParVille = {
   'coubron': coubron,
   'saint-nom-la-breteche': saintNomLaBreteche,
   'ville-avray': villeAvray,
-  'montesson': montesson,
+  'sartrouville': sartrouville,
   'le-vesinet': leVesinet,
   'croissy-seine': croissySeine,
   'sarre-union': sarreUnion,

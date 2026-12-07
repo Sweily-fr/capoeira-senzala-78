@@ -159,7 +159,7 @@ export const professeurs = [
     photo: '/images/professeurs/pica-pau.jpeg',
     email: '',
     telephone: '',
-    villes: ['montesson']
+    villes: ['sartrouville']
   },
   {
     id: 'he-man',
@@ -386,9 +386,9 @@ export const villes = [
     professeurs: getProfesseursParVille('ville-avray')
   },
   {
-    id: 'montesson',
-    nom: 'Montesson',
-    professeurs: getProfesseursParVille('montesson')
+    id: 'sartrouville',
+    nom: 'Sartrouville',
+    professeurs: getProfesseursParVille('sartrouville')
   },
   {
     id: 'le-vesinet',

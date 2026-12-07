@@ -1,0 +1,16 @@
+{
+  "nom": "Sartrouville",
+  "inscriptionHref": "https://mjcsartrouville.asso.fr/capoeira/",
+  "cours": [
+    {
+      "jour": "Jeudi",
+      "cours": [
+        {
+          "heure": "18h15 - 19h15",
+          "age": "7 à 15 ans",
+          "lieu": "Gymnase du Dispensaire, 22 quai de Seine, 78500 Sartrouville"
+        }
+      ]
+    }
+  ]
+}
